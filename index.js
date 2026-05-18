@@ -90,5 +90,5 @@ app.all("*", async (req, res) => {
 
 // Start the persistent server process
 app.listen(PORT, () => {
-    print(`Server successfully listening on port ${PORT}`);
+    console.log(`Server successfully listening on port ${PORT}`);
 });
