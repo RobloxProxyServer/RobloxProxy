@@ -1,0 +1,17 @@
+{
+    "name": "basicproxy",
+    "description": "A basic Roblox proxy for use on Cloudflare Workers.",
+    "version": "1.0.0",
+    "type": "module",
+    "author": "pyxfluff <business@notpyx.me> iiPython <ben@iipython.dev>",
+    "scripts": {
+        "start": "node index.js",
+        "run": "node index.js",
+        "deploy": "wrangler deploy"
+    },
+    "keywords": [],
+    "dependencies": {
+        "express": "^4.21.2",
+        "wrangler": "^3.112.0"
+    }
+}
